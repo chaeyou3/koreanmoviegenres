@@ -70,7 +70,7 @@ li {
     width: 10vw;
     margin-bottom: 0.4vw;
     padding: 0.1vw;
-    background: white;
+    background: rgba(255, 255, 255, 0.9);
     color: black;
     font-size: 0.8vw;
     line-height: 1.3;
