@@ -17,7 +17,7 @@ section {
 }
 
 section p {
-    font-family: "Pretendard Black";
+    font-family:  "Arial Black", Impact, sans-serif;
     font-weight: 900;
     font-size: 19vh;
     line-height: 1;
@@ -141,7 +141,7 @@ li {
     }
 
     section p {
-        font-size: 13vh;
+        font-size: 20vh;
         letter-spacing: 5vw;
     }
 
